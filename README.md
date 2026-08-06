@@ -62,10 +62,17 @@ Um sistema de Business Intelligence desenvolvido para o monitoramento estratégi
 
 ---
 
-## 👨‍💻 Autor
+## 👨‍💻 Autores
 
-Desenvolvido por **Rodrigo Carvalho Lima**  
-*Full Stack Software Developer & Data Analyst*
+Rodrigo Carvalho Lima – Full Stack Software Developer & Data Analyst
+
+Thiago Garcia – Full Stack Software Developer & Data Analyst
+
+Fabrício Barreto – Full Stack Developer
+
+Patrick Moura – Full Stack Developer
+
+Wilson Junior – Full Stack Developer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devrodrigo-carvalho/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rodrigo5431)
